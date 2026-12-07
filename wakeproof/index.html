@@ -5,15 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WakeProof — Unignorable Mission Alarm</title>
   <style>
-    :root { color-scheme: dark; --bg: #050608; --card: #11131A; --crimson: #FF453A; --amber: #FF9F0A; --text: #FFFFFF; --muted: #9CA3B3; }
+    :root {
+      --bg: #F5F2FA;
+      --bg2: #EAE4F5;
+      --card: #FFFFFF;
+      --mint: #D97724;
+      --accent: #D97724;
+      --coral: #D97724;
+      --text: #1E1B2E;
+      --muted: #5E5875;
+      --border: #D6CEE6;
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif; background: linear-gradient(180deg, #F5F2FA 0%, #EAE4F5 100%); min-height: 100vh; color: var(--text); line-height: 1.6; }
     .wrap { max-width: 820px; margin: 0 auto; padding: 48px 24px; }
     .badge { display: inline-block; padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; background: linear-gradient(135deg, var(--crimson), var(--amber)); color: #050608; }
     h1 { font-size: 42px; margin: 16px 0 8px; letter-spacing: -0.02em; }
     p.lead { color: var(--muted); font-size: 18px; margin-bottom: 32px; }
     .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 36px; }
-    .card { background: var(--card); border: 1px solid rgba(255,255,255,0.08); border-radius: 18px; padding: 20px; }
+    .card { background: var(--card); border: 1px solid rgba(217, 119, 36, 0.30); border-radius: 18px; padding: 20px; }
     .card h3 { margin: 0 0 8px; font-size: 17px; color: var(--amber); }
     .card p { margin: 0; font-size: 14px; color: var(--muted); }
     nav { display: flex; flex-wrap: wrap; gap: 16px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08); }
