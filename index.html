@@ -3,170 +3,286 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bee Studio Labs — Privacy-First iOS Apps</title>
-  <style>
-    :root {
-      --bg: #F9F6F0;
-      --card: #FFFFFF;
-      --cream: #EFE8DC;
-      --ink: #1A2238;
-      --muted: #5E6472;
-      --accent: #D97706;
-      --border: #E4DDD0;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      padding: 52px 20px;
-      min-height: 100vh;
-    }
-    .container { max-width: 1000px; margin: 0 auto; }
-    header { margin-bottom: 42px; }
-    .pill {
-      display: inline-block; background: var(--cream); color: var(--ink);
-      font-size: 12px; font-weight: 700; letter-spacing: 0.08em;
-      padding: 6px 14px; border-radius: 999px; margin-bottom: 14px;
-      border: 1px solid var(--border);
-    }
-    h1 {
-      font-family: Georgia, "New York", serif;
-      font-size: 40px; line-height: 1.15; margin-bottom: 12px; letter-spacing: -0.4px;
-    }
-    .subtitle { color: var(--muted); font-size: 17px; max-width: 680px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; margin: 36px 0; }
-    .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 20px;
-      padding: 24px; box-shadow: 0 8px 24px rgba(26, 34, 56, 0.04);
-      display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .card-tag {
-      display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.05em; color: var(--accent); margin-bottom: 8px;
-    }
-    .card h2 { font-size: 20px; margin-bottom: 8px; }
-    .card p { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
-    .links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; font-weight: 600; }
-    .links a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--border); padding-bottom: 1px; }
-    .links a:hover { color: var(--accent); border-color: var(--accent); }
-    footer {
-      border-top: 1px solid var(--border); padding-top: 22px; color: var(--muted);
-      font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px;
-    }
-    footer a { color: var(--ink); text-decoration: none; font-weight: 600; }
-  </style>
+  <title>Bee Studio Labs — Privacy-First iOS Apps &amp; Product Engineering</title>
+  <meta name="description" content="Bee Studio Labs builds calm, on-device iOS apps and partners with founders to ship native SwiftUI products from 0 to App Store." />
+  <link rel="stylesheet" href="/assets/styles.css" />
 </head>
 <body>
-  <div class="container">
-    <header>
-      <span class="pill">BEE STUDIO LABS</span>
-      <h1>Calm, On-Device iOS Utility &amp; Wellness Apps</h1>
-      <p class="subtitle">Focused mobile tools engineered with native Apple frameworks, zero unnecessary cloud storage, and tactile editorial craft.</p>
-    </header>
-    <div class="grid">
-      <div class="card">
-        <div>
-          <span class="card-tag">Audio Reader</span>
-          <h2>PaperAloud</h2>
-          <p>Offline PDF, EPUB &amp; OCR camera-to-speech reader with live word-by-word highlighting and natural iOS voices.</p>
-        </div>
-        <div class="links">
-          <a href="/paperaloud/">Overview</a>
-          <a href="/paperaloud/privacy/">Privacy</a>
-          <a href="/paperaloud/terms/">Terms</a>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <span class="card-tag">Voice Notes</span>
-          <h2>VoxMint</h2>
-          <p>100% offline voice recorder and Whisper transcription studio — audio never leaves your iPhone.</p>
-        </div>
-        <div class="links">
-          <a href="mailto:bee.applicationdesign@gmail.com">Support</a>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <span class="card-tag">Sleep Audio</span>
-          <h2>SnoreMint</h2>
-          <p>On-device nightly snore score, audio clips, remedy tags, and morning Doctor Summary PDF export.</p>
-        </div>
-        <div class="links">
-          <a href="mailto:bee.applicationdesign@gmail.com">Support</a>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <span class="card-tag">Barometer &amp; Air</span>
-          <h2>MigraineAir</h2>
-          <p>Track sudden barometric pressure drops, air quality, and Apple Health signals with zero ads.</p>
-        </div>
-        <div class="links">
-          <a href="/migraineair/">Overview</a>
-          <a href="/migraineair/privacy/">Privacy</a>
-          <a href="/migraineair/support/">Support</a>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <span class="card-tag">Photo Cleaner</span>
-          <h2>Flick</h2>
-          <p>100% on-device AI photo, receipt &amp; duplicate cleaner with swipe decks and Best-Shot Picker.</p>
-        </div>
-        <div class="links">
-          <a href="/flick/">Overview</a>
-          <a href="/flick/privacy/">Privacy</a>
-          <a href="/flick/support/">Support</a>
-          <a href="/flick/terms/">Terms</a>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <span class="card-tag">AlarmKit</span>
-          <h2>WakeProof</h2>
-          <p>Mission-based no-snooze alarm built with iOS AlarmKit to get you out of bed.</p>
-        </div>
-        <div class="links">
-          <a href="/wakeproof/">Overview</a>
-          <a href="/wakeproof/privacy/">Privacy</a>
-          <a href="/wakeproof/support/">Support</a>
-          <a href="/wakeproof/terms/">Terms</a>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <span class="card-tag">Cycle &amp; Pregnancy</span>
-          <h2>Alunelle</h2>
-          <p>100% private cycle &amp; pregnancy companion with on-device encrypted notes and Face ID lock.</p>
-        </div>
-        <div class="links">
-          <a href="/alunelle/">Overview</a>
-          <a href="/alunelle/privacy/">Privacy</a>
-          <a href="/alunelle/support/">Support</a>
-          <a href="/alunelle/terms/">Terms</a>
-        </div>
-      </div>
-      <div class="card">
-        <div>
-          <span class="card-tag">Daily Prayer</span>
-          <h2>Waqt Plus</h2>
-          <p>Calm, ad-free prayer times, offline Qibla compass, Quran reader &amp; Apple Watch companion.</p>
-        </div>
-        <div class="links">
-          <a href="/waqt-plus/">Overview</a>
-          <a href="/waqt-plus/privacy/">Privacy</a>
-          <a href="/waqt-plus/support/">Support</a>
-          <a href="/waqt-plus/terms/">Terms</a>
-        </div>
+  <div class="nav-wrap">
+    <div class="container nav">
+      <a class="brand" href="/">
+        <img src="/assets/icons/beestudio.jpg" alt="Bee Studio Labs" />
+        <span>Bee Studio Labs</span>
+      </a>
+      <div class="nav-links">
+        <a href="/#apps" class="hide-sm">Apps</a>
+        <a href="/services/">Services</a>
+        <a href="/contact/" class="nav-cta">Hire Us</a>
       </div>
     </div>
-    <footer>
-      <div>© 2026 Bee Studio Labs</div>
-      <div>Contact: <a href="mailto:bee.applicationdesign@gmail.com">bee.applicationdesign@gmail.com</a></div>
-    </footer>
   </div>
+
+  <main class="container">
+    <section class="hero">
+      <span class="pill">Independent iOS Product Studio</span>
+      <h1>We craft calm, privacy-first iOS apps &amp; custom mobile products.</h1>
+      <p class="lead">Bee Studio Labs designs and engineers native SwiftUI applications powered by on-device Apple AI, audio DSP, and computer vision — built for speed, tactile polish, and zero ad-SDK bloat.</p>
+      <div class="hero-actions">
+        <a href="#apps" class="btn btn-primary">Explore Our Apps</a>
+        <a href="/contact/" class="btn btn-secondary">Start a Project</a>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div class="stat-box">
+        <strong>8 Native Apps</strong>
+        <span>Shipped across Audio, Health &amp; Utility</span>
+      </div>
+      <div class="stat-box">
+        <strong>100% On-Device</strong>
+        <span>Vision OCR, WhisperKit &amp; SoundAnalysis</span>
+      </div>
+      <div class="stat-box">
+        <strong>Zero Ad-SDKs</strong>
+        <span>Privacy-first StoreKit 2 monetization</span>
+      </div>
+      <div class="stat-box">
+        <strong>0 → App Store</strong>
+        <span>Available for custom iOS client builds</span>
+      </div>
+    </section>
+
+    <section id="apps">
+      <div class="section-head">
+        <div>
+          <h2>Featured Portfolio</h2>
+          <p>Native iOS &amp; Apple Watch applications engineered in-house by Bee Studio Labs.</p>
+        </div>
+        <div class="filters" role="tablist">
+          <button class="filter-btn active" data-filter="all">All (8)</button>
+          <button class="filter-btn" data-filter="audio">Audio &amp; Voice</button>
+          <button class="filter-btn" data-filter="health">Health &amp; Wellness</button>
+          <button class="filter-btn" data-filter="utility">Productivity</button>
+        </div>
+      </div>
+
+      <div class="grid" id="apps-grid">
+        <article class="card" data-category="audio">
+          <div>
+            <div class="card-top">
+              <img class="app-icon" src="/assets/icons/paperaloud.jpg" alt="PaperAloud icon" />
+              <div>
+                <span class="card-tag">Audio Reader</span>
+                <h3>PaperAloud</h3>
+              </div>
+            </div>
+            <p>Offline PDF, EPUB, web article, and camera-OCR reader with live word-by-word highlighting and background spoken playback.</p>
+            <div class="tech-tags">
+              <span>PDFKit</span><span>Vision OCR</span><span>AVSpeech</span><span>StoreKit 2</span>
+            </div>
+          </div>
+          <div class="links">
+            <a href="/paperaloud/">Overview</a>
+            <a href="/paperaloud/privacy/">Privacy</a>
+            <a href="/paperaloud/terms/">Terms</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="audio">
+          <div>
+            <div class="card-top">
+              <img class="app-icon" src="/assets/icons/voxmint.jpg" alt="VoxMint icon" />
+              <div>
+                <span class="card-tag">Voice Notes</span>
+                <h3>VoxMint</h3>
+              </div>
+            </div>
+            <p>100% offline voice recorder and Whisper transcription studio — record, transcribe, and search field notes with zero cloud uploads.</p>
+            <div class="tech-tags">
+              <span>WhisperKit</span><span>CoreML</span><span>Widgets</span><span>Share Ext</span>
+            </div>
+          </div>
+          <div class="links">
+            <a href="/contact/">Request Demo</a>
+            <a href="mailto:bee.applicationdesign@gmail.com">Support</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="audio health">
+          <div>
+            <div class="card-top">
+              <img class="app-icon" src="/assets/icons/snoremint.jpg" alt="SnoreMint icon" />
+              <div>
+                <span class="card-tag">Sleep Audio</span>
+                <h3>SnoreMint</h3>
+              </div>
+            </div>
+            <p>On-device nightly snore score, real audio clips, sleep remedy tagging, ambient soundscapes, and morning Doctor Summary PDF export.</p>
+            <div class="tech-tags">
+              <span>SoundAnalysis</span><span>CoreAudio</span><span>PDF Export</span>
+            </div>
+          </div>
+          <div class="links">
+            <a href="/contact/">Request Demo</a>
+            <a href="mailto:bee.applicationdesign@gmail.com">Support</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="health">
+          <div>
+            <div class="card-top">
+              <img class="app-icon" src="/assets/icons/migraineair.jpg" alt="MigraineAir icon" />
+              <div>
+                <span class="card-tag">Barometer &amp; Air</span>
+                <h3>MigraineAir</h3>
+              </div>
+            </div>
+            <p>5-day barometric pressure radar, live air quality index, and Apple Health signal tracking to anticipate pressure-triggered headaches.</p>
+            <div class="tech-tags">
+              <span>CMAltimeter</span><span>HealthKit</span><span>WeatherKit</span>
+            </div>
+          </div>
+          <div class="links">
+            <a href="/migraineair/">Overview</a>
+            <a href="/migraineair/privacy/">Privacy</a>
+            <a href="/migraineair/support/">Support</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="utility">
+          <div>
+            <div class="card-top">
+              <img class="app-icon" src="/assets/icons/flick.jpg" alt="Flick icon" />
+              <div>
+                <span class="card-tag">Storage Cleaner</span>
+                <h3>Flick</h3>
+              </div>
+            </div>
+            <p>On-device AI photo, receipt, and duplicate cleaner with tactile swipe decks, video compression, and Best-Shot Picker.</p>
+            <div class="tech-tags">
+              <span>PhotoKit</span><span>Vision</span><span>AVAssetExport</span>
+            </div>
+          </div>
+          <div class="links">
+            <a href="/flick/">Overview</a>
+            <a href="/flick/privacy/">Privacy</a>
+            <a href="/flick/support/">Support</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="utility">
+          <div>
+            <div class="card-top">
+              <img class="app-icon" src="/assets/icons/wakeproof.jpg" alt="WakeProof icon" />
+              <div>
+                <span class="card-tag">AlarmKit</span>
+                <h3>WakeProof</h3>
+              </div>
+            </div>
+            <p>Mission-based no-snooze alarm built on Apple AlarmKit — walk verified steps or scan a household barcode to silence the alarm.</p>
+            <div class="tech-tags">
+              <span>AlarmKit</span><span>CoreMotion</span><span>Barcode Scan</span>
+            </div>
+          </div>
+          <div class="links">
+            <a href="/wakeproof/">Overview</a>
+            <a href="/wakeproof/privacy/">Privacy</a>
+            <a href="/wakeproof/support/">Support</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="health">
+          <div>
+            <div class="card-top">
+              <div class="app-monogram" style="background: #6E3552;">A</div>
+              <div>
+                <span class="card-tag">Cycle &amp; Pregnancy</span>
+                <h3>Alunelle</h3>
+              </div>
+            </div>
+            <p>Private cycle and pregnancy companion with 12-month forecasts, kick counter, contraction timer, and AES-GCM encrypted notes behind Face ID.</p>
+            <div class="tech-tags">
+              <span>CryptoKit</span><span>Face ID</span><span>HealthKit</span>
+            </div>
+          </div>
+          <div class="links">
+            <a href="/alunelle/">Overview</a>
+            <a href="/alunelle/privacy/">Privacy</a>
+            <a href="/alunelle/support/">Support</a>
+          </div>
+        </article>
+
+        <article class="card" data-category="utility">
+          <div>
+            <div class="card-top">
+              <div class="app-monogram" style="background: #0E5A3A;">W</div>
+              <div>
+                <span class="card-tag">Daily Prayer</span>
+                <h3>Waqt Plus</h3>
+              </div>
+            </div>
+            <p>Ad-free prayer times, offline Qibla compass, Quran reader, Dhikr counter, and Apple Watch companion in an Emerald Ivory design.</p>
+            <div class="tech-tags">
+              <span>WatchOS</span><span>CoreLocation</span><span>Widgets</span>
+            </div>
+          </div>
+          <div class="links">
+            <a href="/waqt-plus/">Overview</a>
+            <a href="/waqt-plus/privacy/">Privacy</a>
+            <a href="/waqt-plus/support/">Support</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="hire-band">
+      <span class="pill" style="background: rgba(255,255,255,0.12); color: #FDE68A; border-color: rgba(255,255,255,0.2);">Partner With Us</span>
+      <h2>Need a clean, App Store–ready iOS product built fast?</h2>
+      <p class="sub">We take selected client projects from concept and UI architecture all the way through SwiftUI engineering, StoreKit 2 monetization, and App Store approval.</p>
+      <div class="hire-grid">
+        <div class="hire-item">
+          <h3>0 → App Store MVP</h3>
+          <p>End-to-end SwiftUI architecture, localization, onboarding, and zero-rejection App Store compliance.</p>
+        </div>
+        <div class="hire-item">
+          <h3>On-Device AI &amp; Audio</h3>
+          <p>WhisperKit, Vision OCR, SoundAnalysis, CoreML, and offline document/media processing with zero server bills.</p>
+        </div>
+        <div class="hire-item">
+          <h3>Redesign &amp; Monetization</h3>
+          <p>Tactile Apple Design Award–inspired UI refreshes, StoreKit 2 paywalls, and ASO store assets.</p>
+        </div>
+      </div>
+      <div class="hero-actions">
+        <a href="/contact/" class="btn" style="background: #F5B951; color: #1A2238;">Discuss Your Project</a>
+        <a href="/services/" class="btn" style="background: rgba(255,255,255,0.12); color: #FFFFFF;">View Capabilities</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div>© 2026 Bee Studio Labs · Independent iOS Engineering</div>
+    <div>
+      <a href="/services/">Services</a> ·
+      <a href="/contact/">Contact</a> ·
+      <a href="mailto:bee.applicationdesign@gmail.com">bee.applicationdesign@gmail.com</a>
+    </div>
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#apps-grid .card');
+    buttons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        buttons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        cards.forEach(card => {
+          const cats = card.dataset.category.split(' ');
+          card.style.display = (filter === 'all' || cats.includes(filter)) ? 'flex' : 'none';
+        });
+      });
+    });
+  </script>
 </body>
 </html>
