@@ -3,87 +3,94 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WalkPin Live Safety Beacon — Bee Studio Labs</title>
+  <title>WalkPin — Live Safety Beacon</title>
   <style>
-    :root { --bg: #F6F5F2; --card: #FFF; --ink: #18202C; --muted: #5C6573; --border: #DFDBD2; --sos: #D95D39; --safe: #2B7A58; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); padding: 28px 16px; min-height: 100vh; }
-    .wrap { max-width: 640px; margin: 0 auto; }
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 24px; padding: 24px; box-shadow: 0 10px 28px rgba(24,32,44,0.05); }
-    .badge { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 14px; }
-    .badge.ACTIVE { background: #FCECE7; color: var(--sos); }
-    .badge.SOS { background: var(--sos); color: #FFF; }
-    .badge.SAFE { background: #E6F4EC; color: var(--safe); }
-    h1 { font-size: 26px; margin-bottom: 6px; }
-    .sub { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
-    .meta { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-bottom: 18px; }
-    .box { background: var(--bg); border: 1px solid var(--border); border-radius: 14px; padding: 12px; }
-    .box small { display: block; font-size: 11px; color: var(--muted); font-weight: 600; text-transform: uppercase; }
-    .box strong { font-size: 15px; }
-    iframe { width: 100%; height: 280px; border: 1px solid var(--border); border-radius: 16px; margin-bottom: 16px; }
-    .btns { display: flex; gap: 10px; flex-wrap: wrap; }
-    .btn { flex: 1; text-align: center; text-decoration: none; font-weight: 600; font-size: 14px; padding: 13px 16px; border-radius: 14px; }
-    .btn-dark { background: var(--ink); color: #FFF; }
-    .btn-light { background: var(--bg); color: var(--ink); border: 1px solid var(--border); }
-    .foot { text-align: center; margin-top: 18px; font-size: 12px; color: var(--muted); }
-    .foot a { color: var(--ink); font-weight: 600; text-decoration: none; }
+    :root { --bg:#F5F2EC; --card:#FFFFFF; --ink:#1E2226; --muted:#5E6670; --sage:#2E7D5B; --terra:#C44536; --amber:#D48817; --line:#E5DFD5; }
+    * { box-sizing:border-box; margin:0; padding:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+    body { background:var(--bg); color:var(--ink); min-height:100vh; display:flex; align-items:center; justify-content:center; padding:20px; }
+    .card { width:100%; max-width:460px; background:var(--card); border:1px solid var(--line); border-radius:24px; padding:24px; box-shadow:0 12px 32px rgba(0,0,0,.06); }
+    .badge { display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:700; letter-spacing:.06em; padding:6px 12px; border-radius:999px; margin-bottom:14px; }
+    .ACTIVE { background:#E7F4EE; color:var(--sage); }
+    .SAFE { background:#E7F4EE; color:var(--sage); }
+    .SOS, .DURESS_SOS { background:#FDECEC; color:var(--terra); }
+    h1 { font-size:24px; margin-bottom:4px; }
+    .sub { color:var(--muted); font-size:14px; margin-bottom:18px; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:16px; }
+    .pill { background:var(--bg); border-radius:14px; padding:12px; }
+    .label { font-size:11px; font-weight:700; color:var(--muted); text-transform:uppercase; margin-bottom:4px; }
+    .val { font-size:16px; font-weight:700; }
+    .note { background:var(--bg); border-radius:14px; padding:12px; font-size:14px; margin-bottom:16px; }
+    .btn { display:block; width:100%; text-align:center; background:var(--ink); color:#fff; text-decoration:none; font-weight:700; padding:14px; border-radius:14px; margin-top:10px; }
+    .btn.sos { background:var(--terra); }
+    .foot { text-align:center; font-size:12px; color:var(--muted); margin-top:16px; }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="card" id="beacon-card">
-      <div id="status-badge" class="badge ACTIVE">WALKPIN LIVE BEACON</div>
-      <h1 id="sender-title">WalkPin Safety Beacon</h1>
-      <p class="sub" id="mode-sub">Waiting for live trip beacon payload...</p>
-      <div class="meta">
-        <div class="box"><small>Battery</small><strong id="battery-val">—</strong></div>
-        <div class="box"><small>Coordinates</small><strong id="coord-val">—</strong></div>
-        <div class="box"><small>Updated</small><strong id="updated-val">—</strong></div>
-      </div>
-      <div id="note-box" class="box" style="display:none; margin-bottom: 16px;">
-        <small>Trip Note</small><strong id="note-val"></strong>
-      </div>
-      <iframe id="map-frame" loading="lazy" src="about:blank"></iframe>
-      <div class="btns">
-        <a id="apple-maps" class="btn btn-dark" href="#" target="_blank" rel="noopener">Open in Apple Maps</a>
-        <a id="google-maps" class="btn btn-light" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
-      </div>
+  <main class="card">
+    <div id="statusBadge" class="badge ACTIVE">● LOADING</div>
+    <h1 id="sender">WalkPin Safety Beacon</h1>
+    <p id="mode" class="sub">Connecting to live session…</p>
+    <div class="grid">
+      <div class="pill"><div class="label">Battery</div><div id="battery" class="val">—</div></div>
+      <div class="pill"><div class="label">Last Update</div><div id="updated" class="val">—</div></div>
     </div>
-    <p class="foot">Powered by <a href="https://beestudiolabs.com">Bee Studio Labs</a> · Zero-install WalkPin safety beacon</p>
-  </div>
+    <div id="noteBox" class="note" style="display:none;"></div>
+    <a id="mapBtn" class="btn" href="#" target="_blank" style="display:none;">Open Location in Apple Maps</a>
+    <a id="gmapBtn" class="btn" href="#" target="_blank" style="display:none;background:#2F6FED;">Open Location in Google Maps</a>
+    <p class="foot">Powered by WalkPin · Bee Studio Labs · Auto-refreshes every 5s</p>
+  </main>
   <script>
-    (function() {
-      const hash = window.location.hash.replace(/^#/, '');
-      if (!hash) return;
-      try {
-        const b64 = hash.replace(/-/g, '+').replace(/_/g, '/');
-        const json = decodeURIComponent(escape(atob(b64)));
-        const d = JSON.parse(json);
-        const st = (d.status || 'ACTIVE').toUpperCase();
-        const badge = document.getElementById('status-badge');
-        badge.className = 'badge ' + st;
-        badge.textContent = st === 'SOS' ? 'SOS ALERT — CHECK-IN MISSED' : (st === 'SAFE' ? 'ARRIVED SAFE' : 'LIVE WALK ACTIVE');
-        document.getElementById('sender-title').textContent = (d.sender || 'WalkPin User') + ' — ' + (d.mode || 'Safety Trip');
-        document.getElementById('mode-sub').textContent = st === 'SOS'
-          ? 'This contact missed their WalkPin check-in timer. Please reach out or check their location below.'
-          : 'Live WalkPin check-in status shared directly from iPhone.';
-        document.getElementById('battery-val').textContent = (d.battery ?? '—') + '%';
-        const lat = Number(d.lat).toFixed(5), lng = Number(d.lng).toFixed(5);
-        document.getElementById('coord-val').textContent = lat + ', ' + lng;
-        document.getElementById('updated-val').textContent = d.updatedIso ? new Date(d.updatedIso).toLocaleTimeString() : 'Just now';
-        if (d.note) {
-          document.getElementById('note-box').style.display = 'block';
-          document.getElementById('note-val').textContent = d.note;
-        }
-        const delta = 0.008;
-        const bbox = `${Number(d.lng)-delta},${Number(d.lat)-delta},${Number(d.lng)+delta},${Number(d.lat)+delta}`;
-        document.getElementById('map-frame').src = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${d.lat},${d.lng}`;
-        document.getElementById('apple-maps').href = `https://maps.apple.com/?ll=${d.lat},${d.lng}&q=${encodeURIComponent(d.sender || 'WalkPin')}`;
-        document.getElementById('google-maps').href = `https://www.google.com/maps/search/?api=1&query=${d.lat},${d.lng}`;
-      } catch (e) {
-        document.getElementById('mode-sub').textContent = 'Invalid or expired beacon link.';
+    const hash = location.hash.replace(/^#/, "").trim();
+    const isLiveId = /^[a-f0-9]{12,24}$/.test(hash);
+
+    function render(d) {
+      const st = d.status || "ACTIVE";
+      const badge = document.getElementById("statusBadge");
+      badge.className = "badge " + st;
+      badge.textContent = st === "SOS" || st === "DURESS_SOS" ? "▲ SOS ALERT" : (st === "SAFE" ? "✓ ARRIVED SAFE" : "● LIVE ACTIVE");
+      document.getElementById("sender").textContent = d.sender_name || d.sender || "WalkPin User";
+      document.getElementById("mode").textContent = (d.mode || "Safety Session") + (st === "DURESS_SOS" ? " · Silent Duress Triggered" : "");
+      document.getElementById("battery").textContent = (d.battery ?? "—") + "%";
+      const ts = d.updated_at || d.updatedIso;
+      document.getElementById("updated").textContent = ts ? new Date(ts).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" }) : "—";
+      const note = d.note || "";
+      if (note) { const nb = document.getElementById("noteBox"); nb.style.display = "block"; nb.textContent = note; }
+      if (typeof d.lat === "number" && typeof d.lng === "number") {
+        const mb = document.getElementById("mapBtn");
+        mb.style.display = "block";
+        mb.href = `https://maps.apple.com/?ll=${d.lat},${d.lng}&q=${encodeURIComponent((d.sender_name || "WalkPin") + " (" + st + ")")}`;
+        mb.className = (st === "SOS" || st === "DURESS_SOS") ? "btn sos" : "btn";
+        const gb = document.getElementById("gmapBtn");
+        gb.style.display = "block";
+        gb.href = `https://maps.google.com/?q=${d.lat},${d.lng}`;
       }
-    })();
+    }
+
+    async function pollLive() {
+      try {
+        const r = await fetch(`https://api.beestudiolabs.com/walkpin/sessions/${hash}`);
+        if (!r.ok) throw new Error("not found");
+        render(await r.json());
+      } catch (e) {
+        document.getElementById("statusBadge").textContent = "SESSION UNAVAILABLE";
+        document.getElementById("mode").textContent = "This beacon link has expired or does not exist.";
+      }
+    }
+
+    if (isLiveId) {
+      pollLive();
+      setInterval(pollLive, 5000);
+    } else if (hash) {
+      try {
+        const b64 = hash.replace(/-/g, "+").replace(/_/g, "/");
+        render(JSON.parse(atob(b64)));
+        document.querySelector(".foot").textContent = "Static Location Snapshot · WalkPin";
+      } catch (e) {
+        document.getElementById("mode").textContent = "Invalid beacon link.";
+      }
+    } else {
+      document.getElementById("mode").textContent = "Open a WalkPin live safety link to view real-time status.";
+    }
   </script>
 </body>
 </html>
