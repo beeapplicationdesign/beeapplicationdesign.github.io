@@ -4,9 +4,10 @@
   <meta name="p:domain_verify" content="b671c63f369471256005ed665f392eab"/>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bee Studio Labs — Mobile Apps, Backend &amp; Product Engineering</title>
-  <meta name="description" content="Bee Studio Labs builds custom mobile products, scalable backend systems, and AI-powered applications from 0 to production." />
-  <link rel="stylesheet" href="/assets/styles.css" />
+  <title>Bee Studio Labs — Independent iOS &amp; Edge Product Studio</title>
+  <meta name="description" content="Bee Studio Labs designs and engineers native iOS applications, on-device AI tools, and resilient Cloudflare edge backends from zero to App Store." />
+  <link rel="icon" type="image/jpeg" href="/assets/icons/beestudio.jpg" />
+  <link rel="stylesheet" href="/assets/styles.css?v=3" />
 </head>
 <body>
   <div class="nav-wrap">
@@ -16,255 +17,444 @@
         <span>Bee Studio Labs</span>
       </a>
       <div class="nav-links">
-        <a href="/#apps" class="hide-sm">Apps</a>
+        <a href="#flagships" class="hide-sm">Flagships</a>
+        <a href="#directory" class="hide-sm">All Apps</a>
         <a href="/services/">Services</a>
-        <a href="/contact/" class="nav-cta">Hire Us</a>
+        <a href="/contact/" class="nav-cta">Start a Project</a>
       </div>
     </div>
   </div>
 
   <main class="container">
+    <!-- Hero -->
     <section class="hero">
-      <span class="pill">Independent Product &amp; Engineering Studio</span>
-      <h1>We craft tactile mobile apps &amp; scalable backend products.</h1>
-      <p class="lead">Bee Studio Labs designs and engineers custom mobile applications and backend systems — combining clean product craft, on-device AI, and resilient cloud architecture.</p>
-      <div class="hero-actions">
-        <a href="#apps" class="btn btn-primary">Explore Our Apps</a>
-        <a href="/contact/" class="btn btn-secondary">Start a Project</a>
+      <div class="hero-split">
+        <div>
+          <div class="availability">
+            <span class="availability-dot" aria-hidden="true"></span>
+            <span>Independent iOS &amp; Edge Engineering Studio · Taking Q1 Client Builds</span>
+          </div>
+          <h1>Native iOS products engineered to feel <em>physical</em>.</h1>
+          <p class="lead">We design, build, and ship privacy-first Apple apps and always-on Cloudflare edge backends — pairing tactile SwiftUI craft with on-device neural models, real-time sensors, and zero-bloat architecture.</p>
+          <div class="hero-actions">
+            <a href="#flagships" class="btn btn-primary">Explore the Suite</a>
+            <a href="/contact/" class="btn btn-secondary">Partner With Us</a>
+          </div>
+          <div class="hero-proof">
+            <div class="proof-item">
+              <strong>12 Native Apps</strong>
+              <span>iOS, iPadOS &amp; watchOS</span>
+            </div>
+            <div class="proof-item">
+              <strong>On-Device AI</strong>
+              <span>Piper TTS, WhisperKit, Vision OCR</span>
+            </div>
+            <div class="proof-item">
+              <strong>Edge Cloud</strong>
+              <span>Cloudflare Workers, D1 &amp; R2</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Live Showcase Stage -->
+        <div class="stage-frame" aria-label="Featured App Showcase">
+          <div class="stage-visual">
+            <img id="stageImg" src="/assets/showcase/paperaloud.jpg" alt="PaperAloud offline audiobook studio preview" />
+          </div>
+          <div class="stage-bar">
+            <div class="stage-meta">
+              <img id="stageIcon" src="/assets/icons/paperaloud.jpg" alt="PaperAloud icon" />
+              <div>
+                <strong id="stageTitle">PaperAloud</strong>
+                <span id="stageSub">Offline Neural TTS · PDF, EPUB &amp; Scanned OCR</span>
+              </div>
+            </div>
+            <a id="stageLink" href="https://apps.apple.com/app/id6852222286" target="_blank" rel="noopener" class="btn btn-secondary" style="padding: 8px 14px; font-size: 12.5px;">App Store ↗</a>
+          </div>
+          <div class="stage-tabs" role="tablist" aria-label="Switch showcased flagship app">
+            <button class="stage-tab active" data-stage="paperaloud" role="tab" aria-selected="true">PaperAloud</button>
+            <button class="stage-tab" data-stage="cellproof" role="tab" aria-selected="false">CellProof</button>
+            <button class="stage-tab" data-stage="walkpin" role="tab" aria-selected="false">WalkPin</button>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="stats-strip">
-      <div class="stat-box">
-        <strong>Custom Mobile Apps</strong>
-        <span>Shipped across Audio, Health &amp; Utility</span>
-      </div>
-      <div class="stat-box">
-        <strong>Backend &amp; APIs</strong>
-        <span>Scalable cloud, workers &amp; databases</span>
-      </div>
-      <div class="stat-box">
-        <strong>On-Device &amp; Cloud AI</strong>
-        <span>Vision OCR, Whisper &amp; Audio DSP</span>
-      </div>
-      <div class="stat-box">
-        <strong>0 → Production</strong>
-        <span>Available for custom client builds</span>
-      </div>
-    </section>
-
-    <section id="apps">
+    <!-- Flagship Showcases -->
+    <section id="flagships" class="section-block">
       <div class="section-head">
         <div>
-          <h2>Featured Portfolio</h2>
-          <p>Native iOS &amp; Apple Watch applications engineered in-house by Bee Studio Labs.</p>
-        </div>
-        <div class="filters" role="tablist">
-          <button class="filter-btn active" data-filter="all">All Apps</button>
-          <button class="filter-btn" data-filter="audio">Audio &amp; Voice</button>
-          <button class="filter-btn" data-filter="health">Health &amp; Wellness</button>
-          <button class="filter-btn" data-filter="utility">Productivity</button>
+          <h2>Flagship Releases</h2>
+          <p>Deep-craft consumer products built end-to-end in Swift, Metal/CoreML, and Cloudflare edge infrastructure.</p>
         </div>
       </div>
 
-      <div class="grid" id="apps-grid">
-        <article class="card" data-category="audio">
-          <div>
-            <a class="card-top" href="https://apps.apple.com/app/id6852222286" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
-              <img class="app-icon" src="/assets/icons/paperaloud.jpg" alt="PaperAloud icon" />
+      <div class="flagship-list">
+        <!-- PaperAloud -->
+        <article class="flagship-row">
+          <div class="flagship-media">
+            <img src="/assets/showcase/paperaloud.jpg" alt="PaperAloud interface showcase" loading="lazy" />
+          </div>
+          <div class="flagship-copy">
+            <div class="flagship-header">
+              <img src="/assets/icons/paperaloud.jpg" alt="PaperAloud app icon" />
               <div>
-                <span class="card-tag">Audio Reader</span>
+                <div class="flagship-sub">Offline Neural Audiobook Studio</div>
                 <h3>PaperAloud</h3>
               </div>
-            </a>
-            <p>Offline PDF, EPUB, web article, and camera-OCR reader with live word-by-word highlighting and background spoken playback.</p>
-            <div class="tech-tags">
-              <span>PDFKit</span><span>Vision OCR</span><span>AVSpeech</span><span>StoreKit 2</span>
             </div>
-          </div>
-          <div class="links">
-            <a href="https://apps.apple.com/app/id6852222286" target="_blank" rel="noopener" style="color: var(--accent);">App Store ↗</a>
-            <a href="/paperaloud/">Overview</a>
-            <a href="/paperaloud/privacy/">Privacy</a>
+            <p>Turn PDFs, scanned books, EPUBs, and web articles into natural spoken audio 100% on-device. Powered by local Piper ONNX neural voices, Vision OCR fallback, word-synced highlighting, and universal M4A audiobook export.</p>
+            <div class="spec-row">
+              <span>Piper ONNX</span><span>Vision OCR</span><span>PDFKit</span><span>M4A Export</span><span>9 Locales</span>
+            </div>
+            <div class="action-links">
+              <a class="primary-link" href="https://apps.apple.com/app/id6852222286" target="_blank" rel="noopener">View on App Store ↗</a>
+              <a href="/paperaloud/">Overview</a>
+              <a href="/paperaloud/privacy/">Privacy</a>
+            </div>
           </div>
         </article>
 
-        <article class="card" data-category="audio">
-          <div>
-            <a class="card-top" href="https://apps.apple.com/app/id6850862161" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
-              <img class="app-icon" src="/assets/icons/voxmint.jpg" alt="VoxMint icon" />
-              <div>
-                <span class="card-tag">Voice Notes</span>
-                <h3>VoxMint</h3>
-              </div>
-            </a>
-            <p>100% offline voice recorder and Whisper transcription studio — record, transcribe, and search field notes with zero cloud uploads.</p>
-            <div class="tech-tags">
-              <span>WhisperKit</span><span>CoreML</span><span>Widgets</span><span>Share Ext</span>
-            </div>
+        <!-- CellProof -->
+        <article class="flagship-row reverse">
+          <div class="flagship-media">
+            <img src="/assets/showcase/cellproof.jpg" alt="CellProof celestial daily logic puzzle showcase" loading="lazy" />
           </div>
-          <div class="links">
-            <a href="https://apps.apple.com/app/id6850862161" target="_blank" rel="noopener" style="color: var(--accent);">App Store ↗</a>
-            <a href="mailto:bee.applicationdesign@gmail.com">Support</a>
+          <div class="flagship-copy">
+            <div class="flagship-header">
+              <img src="/assets/icons/cellproof.jpg" alt="CellProof app icon" />
+              <div>
+                <div class="flagship-sub">Daily Celestial Logic Puzzle</div>
+                <h3>CellProof</h3>
+              </div>
+            </div>
+            <p>A pure-deduction daily star-grid game with zero guessing and zero ads. Every UTC daily puzzle is deterministically verified on-device for a single unique solution, paired with drag-to-cross gestures, colorblind symbols, Game Center, and Home Screen widgets.</p>
+            <div class="spec-row">
+              <span>Deterministic Solver</span><span>Game Center</span><span>WidgetKit</span><span>iCloud Sync</span><span>7 Locales</span>
+            </div>
+            <div class="action-links">
+              <a class="primary-link" href="https://apps.apple.com/app/id6852546347" target="_blank" rel="noopener">View on App Store ↗</a>
+              <a href="/cellproof/privacy/">Privacy</a>
+            </div>
           </div>
         </article>
 
-        <article class="card" data-category="audio health">
-          <div>
-            <a class="card-top" href="https://apps.apple.com/app/id6849955606" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
-              <img class="app-icon" src="/assets/icons/snoremint.jpg" alt="SnoreMint icon" />
+        <!-- WalkPin -->
+        <article class="flagship-row">
+          <div class="flagship-media">
+            <img src="/assets/showcase/walkpin.jpg" alt="WalkPin personal safety beacon showcase" loading="lazy" />
+          </div>
+          <div class="flagship-copy">
+            <div class="flagship-header">
+              <img src="/assets/icons/walkpin.jpg" alt="WalkPin app icon" />
               <div>
-                <span class="card-tag">Sleep Audio</span>
-                <h3>SnoreMint</h3>
+                <div class="flagship-sub">Personal Safety &amp; Live Web Beacon</div>
+                <h3>WalkPin</h3>
               </div>
-            </a>
-            <p>On-device nightly snore score, real audio clips, sleep remedy tagging, ambient soundscapes, and morning Doctor Summary PDF export.</p>
-            <div class="tech-tags">
-              <span>SoundAnalysis</span><span>CoreAudio</span><span>PDF Export</span>
             </div>
-          </div>
-          <div class="links">
-            <a href="https://apps.apple.com/app/id6849955606" target="_blank" rel="noopener" style="color: var(--accent);">App Store ↗</a>
-            <a href="mailto:bee.applicationdesign@gmail.com">Support</a>
-          </div>
-        </article>
-
-        <article class="card" data-category="health">
-          <div>
-            <a class="card-top" href="https://apps.apple.com/app/id6849957887" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
-              <img class="app-icon" src="/assets/icons/migraineair.jpg" alt="MigraineAir icon" />
-              <div>
-                <span class="card-tag">Barometer &amp; Air</span>
-                <h3>MigraineAir</h3>
-              </div>
-            </a>
-            <p>5-day barometric pressure radar, live air quality index, and Apple Health signal tracking to anticipate pressure-triggered headaches.</p>
-            <div class="tech-tags">
-              <span>CMAltimeter</span><span>HealthKit</span><span>WeatherKit</span>
+            <p>Walk-home safety timer with background Core Location tracking, Hold-to-Stay-Safe, silent Duress PIN, and real-time browser beacons hosted on Cloudflare Workers + D1 — so trusted contacts track your route without installing an app.</p>
+            <div class="spec-row">
+              <span>CoreLocation BG</span><span>Cloudflare D1</span><span>APNs</span><span>Duress PIN</span><span>Face ID</span>
             </div>
-          </div>
-          <div class="links">
-            <a href="https://apps.apple.com/app/id6849957887" target="_blank" rel="noopener" style="color: var(--accent);">App Store ↗</a>
-            <a href="/migraineair/">Overview</a>
-            <a href="/migraineair/privacy/">Privacy</a>
-          </div>
-        </article>
-
-        <article class="card" data-category="utility">
-          <div>
-            <a class="card-top" href="https://apps.apple.com/app/id6840126636" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
-              <img class="app-icon" src="/assets/icons/flick.jpg" alt="Flick icon" />
-              <div>
-                <span class="card-tag">Storage Cleaner</span>
-                <h3>Flick</h3>
-              </div>
-            </a>
-            <p>On-device AI photo, receipt, and duplicate cleaner with tactile swipe decks, video compression, and Best-Shot Picker.</p>
-            <div class="tech-tags">
-              <span>PhotoKit</span><span>Vision</span><span>AVAssetExport</span>
+            <div class="action-links">
+              <a class="primary-link" href="https://apps.apple.com/app/id6852352357" target="_blank" rel="noopener">View on App Store ↗</a>
+              <a href="/walkpin/privacy/">Privacy</a>
             </div>
-          </div>
-          <div class="links">
-            <a href="https://apps.apple.com/app/id6840126636" target="_blank" rel="noopener" style="color: var(--accent);">App Store ↗</a>
-            <a href="/flick/">Overview</a>
-            <a href="/flick/privacy/">Privacy</a>
-          </div>
-        </article>
-
-        <article class="card" data-category="utility">
-          <div>
-            <a class="card-top" href="https://apps.apple.com/app/id6840126896" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
-              <img class="app-icon" src="/assets/icons/wakeproof.jpg" alt="WakeProof icon" />
-              <div>
-                <span class="card-tag">AlarmKit</span>
-                <h3>WakeProof</h3>
-              </div>
-            </a>
-            <p>Mission-based no-snooze alarm built on Apple AlarmKit — walk verified steps or scan a household barcode to silence the alarm.</p>
-            <div class="tech-tags">
-              <span>AlarmKit</span><span>CoreMotion</span><span>Barcode Scan</span>
-            </div>
-          </div>
-          <div class="links">
-            <a href="https://apps.apple.com/app/id6840126896" target="_blank" rel="noopener" style="color: var(--accent);">App Store ↗</a>
-            <a href="/wakeproof/">Overview</a>
-            <a href="/wakeproof/privacy/">Privacy</a>
-          </div>
-        </article>
-
-        <article class="card" data-category="health">
-          <div>
-            <a class="card-top" href="https://apps.apple.com/app/id6838961357" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
-              <img class="app-icon" src="/assets/icons/alunelle.jpg?v=2" alt="Alunelle icon" />
-              <div>
-                <span class="card-tag">Cycle &amp; Pregnancy</span>
-                <h3>Alunelle</h3>
-              </div>
-            </a>
-            <p>Private cycle and pregnancy companion with 12-month forecasts, kick counter, contraction timer, and AES-GCM encrypted notes behind Face ID.</p>
-            <div class="tech-tags">
-              <span>CryptoKit</span><span>Face ID</span><span>HealthKit</span>
-            </div>
-          </div>
-          <div class="links">
-            <a href="https://apps.apple.com/app/id6838961357" target="_blank" rel="noopener" style="color: var(--accent);">App Store ↗</a>
-            <a href="/alunelle/">Overview</a>
-            <a href="/alunelle/privacy/">Privacy</a>
-          </div>
-        </article>
-
-        <article class="card" data-category="utility">
-          <div>
-            <a class="card-top" href="https://apps.apple.com/app/id6758169219" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;">
-              <img class="app-icon" src="/assets/icons/waqtplus.jpg?v=2" alt="Waqt Plus icon" />
-              <div>
-                <span class="card-tag">Daily Prayer</span>
-                <h3>Waqt Plus</h3>
-              </div>
-            </a>
-            <p>Ad-free prayer times, offline Qibla compass, Quran reader, Dhikr counter, and Apple Watch companion in an Emerald Ivory design.</p>
-            <div class="tech-tags">
-              <span>WatchOS</span><span>CoreLocation</span><span>Widgets</span>
-            </div>
-          </div>
-          <div class="links">
-            <a href="https://apps.apple.com/app/id6758169219" target="_blank" rel="noopener" style="color: var(--accent);">App Store ↗</a>
-            <a href="/waqt-plus/">Overview</a>
-            <a href="/waqt-plus/privacy/">Privacy</a>
           </div>
         </article>
       </div>
     </section>
 
+    <!-- Complete Portfolio Directory -->
+    <section id="directory" class="section-block">
+      <div class="section-head">
+        <div>
+          <h2>Complete App Directory</h2>
+          <p>Twelve focused native products engineered and maintained in-house across audio, health, family, and utility.</p>
+        </div>
+        <div class="filters" role="tablist" aria-label="Filter apps by category">
+          <button class="filter-btn active" data-filter="all">All (12)</button>
+          <button class="filter-btn" data-filter="audio">Audio &amp; AI</button>
+          <button class="filter-btn" data-filter="safety">Safety &amp; Family</button>
+          <button class="filter-btn" data-filter="health">Health &amp; Wellness</button>
+          <button class="filter-btn" data-filter="utility">Games &amp; Utility</button>
+        </div>
+      </div>
+
+      <div class="directory" id="apps-grid">
+        <article class="dir-item" data-category="audio">
+          <img class="dir-icon" src="/assets/icons/paperaloud.jpg" alt="PaperAloud icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>PaperAloud</h3>
+              <span class="dir-cat">Audio &amp; AI</span>
+            </div>
+            <p>Offline neural TTS reader for PDFs, scanned pages, EPUBs, and articles with live word tracking and M4A export.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">Piper ONNX · Vision OCR</span>
+              <div class="dir-links">
+                <a class="store-link" href="https://apps.apple.com/app/id6852222286" target="_blank" rel="noopener">App Store ↗</a>
+                <a href="/paperaloud/">Details</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dir-item" data-category="utility">
+          <img class="dir-icon" src="/assets/icons/cellproof.jpg" alt="CellProof icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>CellProof</h3>
+              <span class="dir-cat">Logic Game</span>
+            </div>
+            <p>Daily celestial star-grid logic puzzle with guaranteed unique solutions, teaching hints, Game Center, and widgets.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">SwiftUI · WidgetKit · GameKit</span>
+              <div class="dir-links">
+                <a class="store-link" href="https://apps.apple.com/app/id6852546347" target="_blank" rel="noopener">App Store ↗</a>
+                <a href="/cellproof/privacy/">Privacy</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dir-item" data-category="safety">
+          <img class="dir-icon" src="/assets/icons/walkpin.jpg" alt="WalkPin icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>WalkPin</h3>
+              <span class="dir-cat">Safety</span>
+            </div>
+            <p>Check-in timer, silent Duress PIN, Hold-to-Safe, and real-time browser safety beacon powered by Cloudflare D1.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">CoreLocation · Workers · APNs</span>
+              <div class="dir-links">
+                <a class="store-link" href="https://apps.apple.com/app/id6852352357" target="_blank" rel="noopener">App Store ↗</a>
+                <a href="/walkpin/privacy/">Privacy</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dir-item" data-category="safety">
+          <img class="dir-icon" src="/assets/icons/jarsprout.jpg" alt="JarSprout icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>JarSprout</h3>
+              <span class="dir-cat">Family</span>
+            </div>
+            <p>Kids chore tracker and allowance jar with Parent PIN lock, rotating chores, pre-reader voice mode, and widgets.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">SwiftUI · WidgetKit · AVSpeech</span>
+              <div class="dir-links">
+                <a class="store-link" href="https://apps.apple.com/app/id6852744234" target="_blank" rel="noopener">App Store ↗</a>
+                <a href="/jarsprout/privacy/">Privacy</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dir-item" data-category="safety">
+          <img class="dir-icon" src="/assets/icons/duette.jpg" alt="Duette icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>Duette</h3>
+              <span class="dir-cat">Couples</span>
+            </div>
+            <p>One daily question, two shared habits, and a live Home Screen mood &amp; love-note widget for couples.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">SwiftUI · WidgetKit · Edge API</span>
+              <div class="dir-links">
+                <a href="mailto:bee.applicationdesign@gmail.com">Beta Access</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dir-item" data-category="audio">
+          <img class="dir-icon" src="/assets/icons/voxmint.jpg" alt="VoxMint icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>VoxMint</h3>
+              <span class="dir-cat">Audio &amp; AI</span>
+            </div>
+            <p>100% offline voice recorder and Whisper transcription studio — record, transcribe, and search with zero cloud uploads.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">WhisperKit · CoreML · Widgets</span>
+              <div class="dir-links">
+                <a class="store-link" href="https://apps.apple.com/app/id6850862161" target="_blank" rel="noopener">App Store ↗</a>
+                <a href="/voxmint/privacy/">Privacy</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dir-item" data-category="audio health">
+          <img class="dir-icon" src="/assets/icons/snoremint.jpg" alt="SnoreMint icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>SnoreMint</h3>
+              <span class="dir-cat">Sleep Audio</span>
+            </div>
+            <p>On-device nightly snore score, audio clip capture, remedy tagging, soundscapes, and Doctor Summary PDF export.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">SoundAnalysis · CoreAudio</span>
+              <div class="dir-links">
+                <a class="store-link" href="https://apps.apple.com/app/id6849955606" target="_blank" rel="noopener">App Store ↗</a>
+                <a href="/snoremint/privacy/">Privacy</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dir-item" data-category="health">
+          <img class="dir-icon" src="/assets/icons/migraineair.jpg" alt="MigraineAir icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>MigraineAir</h3>
+              <span class="dir-cat">Health</span>
+            </div>
+            <p>5-day barometric pressure radar, live air quality index, and HealthKit signal tracking for pressure-triggered headaches.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">CMAltimeter · HealthKit</span>
+              <div class="dir-links">
+                <a class="store-link" href="https://apps.apple.com/app/id6849957887" target="_blank" rel="noopener">App Store ↗</a>
+                <a href="/migraineair/">Details</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dir-item" data-category="utility">
+          <img class="dir-icon" src="/assets/icons/flick.jpg" alt="Flick icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>Flick</h3>
+              <span class="dir-cat">Utility</span>
+            </div>
+            <p>On-device AI photo, receipt, and duplicate cleaner with tactile swipe decks, video compression, and Best-Shot Picker.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">PhotoKit · Vision · AVAsset</span>
+              <div class="dir-links">
+                <a class="store-link" href="https://apps.apple.com/app/id6840126636" target="_blank" rel="noopener">App Store ↗</a>
+                <a href="/flick/">Details</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dir-item" data-category="utility">
+          <img class="dir-icon" src="/assets/icons/wakeproof.jpg" alt="WakeProof icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>WakeProof</h3>
+              <span class="dir-cat">AlarmKit</span>
+            </div>
+            <p>Mission-based no-snooze alarm built on Apple AlarmKit — walk verified steps or scan a barcode to silence it.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">AlarmKit · CoreMotion</span>
+              <div class="dir-links">
+                <a class="store-link" href="https://apps.apple.com/app/id6840126896" target="_blank" rel="noopener">App Store ↗</a>
+                <a href="/wakeproof/">Details</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dir-item" data-category="health">
+          <img class="dir-icon" src="/assets/icons/alunelle.jpg?v=2" alt="Alunelle icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>Alunelle</h3>
+              <span class="dir-cat">Health</span>
+            </div>
+            <p>Private cycle and pregnancy companion with 12-month forecasts, kick counter, and AES-GCM encrypted notes behind Face ID.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">CryptoKit · Face ID · HealthKit</span>
+              <div class="dir-links">
+                <a class="store-link" href="https://apps.apple.com/app/id6838961357" target="_blank" rel="noopener">App Store ↗</a>
+                <a href="/alunelle/">Details</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="dir-item" data-category="utility">
+          <img class="dir-icon" src="/assets/icons/waqtplus.jpg?v=2" alt="Waqt Plus icon" loading="lazy" />
+          <div class="dir-body">
+            <div class="dir-top">
+              <h3>Waqt Plus</h3>
+              <span class="dir-cat">Lifestyle</span>
+            </div>
+            <p>Ad-free prayer times, offline Qibla compass, Quran reader, Dhikr counter, and Apple Watch companion.</p>
+            <div class="dir-foot">
+              <span class="dir-tech">watchOS · CoreLocation · Widgets</span>
+              <div class="dir-links">
+                <a class="store-link" href="https://apps.apple.com/app/id6758169219" target="_blank" rel="noopener">App Store ↗</a>
+                <a href="/waqt-plus/">Details</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Studio Craft Principles -->
+    <section class="section-block">
+      <div class="section-head">
+        <div>
+          <h2>How We Build</h2>
+          <p>Three engineering commitments shared by every app in our catalog and every client engagement.</p>
+        </div>
+      </div>
+
+      <div class="pillars">
+        <div class="pillar">
+          <h3>On-Device First</h3>
+          <p>Whenever neural speech, transcription, OCR, or encryption can run directly on Apple Silicon, it stays on the user's phone — zero latency, zero cloud lock-in, and real privacy.</p>
+        </div>
+        <div class="pillar">
+          <h3>Zero-Sleep Edge Backends</h3>
+          <p>When live sync or real-time safety beacons need a server, we build lean APIs on Cloudflare Workers, D1, and R2 with cryptographic token separation and predictable economics.</p>
+        </div>
+        <div class="pillar">
+          <h3>App Store Craft</h3>
+          <p>From StoreKit 2 subscription architecture and multi-language ASO to WidgetKit extensions and Apple Review readiness, we ship complete products — not half-finished prototypes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hire Band -->
     <section class="hire-band">
-      <span class="pill" style="background: rgba(255,255,255,0.12); color: #FDE68A; border-color: rgba(255,255,255,0.2);">Partner With Us</span>
-      <h2>Need a custom mobile product or backend built fast?</h2>
-      <p class="sub">We take selected client projects from concept and UI architecture all the way through mobile engineering, backend APIs, monetization, and store launch.</p>
-      <div class="hire-grid">
-        <div class="hire-item">
-          <h3>0 → Production MVP</h3>
-          <p>End-to-end mobile &amp; backend architecture, localization, onboarding, and store compliance.</p>
-        </div>
-        <div class="hire-item">
-          <h3>Backend, APIs &amp; AI</h3>
-          <p>Scalable APIs, edge workers, databases, plus Whisper, Vision OCR, and real-time audio processing.</p>
-        </div>
-        <div class="hire-item">
-          <h3>Redesign &amp; Monetization</h3>
-          <p>Tactile product UI refreshes, subscription paywalls, and App Store / Play Store growth assets.</p>
+      <div>
+        <h2>Build your next iOS product with us.</h2>
+        <p class="sub">We take a small number of custom client builds each quarter — from initial UX architecture through SwiftUI engineering, backend APIs, monetization, and App Store approval.</p>
+        <div class="hero-actions" style="margin-bottom: 0;">
+          <a href="/contact/" class="btn btn-primary">Discuss Your Project</a>
+          <a href="/services/" class="btn btn-secondary">View Capabilities</a>
         </div>
       </div>
-      <div class="hero-actions">
-        <a href="/contact/" class="btn" style="background: #F5B951; color: #1A2238;">Discuss Your Project</a>
-        <a href="/services/" class="btn" style="background: rgba(255,255,255,0.12); color: #FFFFFF;">View Capabilities</a>
-      </div>
+      <ul class="hire-list">
+        <li>
+          <strong>0 → App Store Launch</strong>
+          <span>Native SwiftUI, StoreKit 2, WidgetKit, localization, and review compliance.</span>
+        </li>
+        <li>
+          <strong>On-Device AI &amp; Audio DSP</strong>
+          <span>CoreML, WhisperKit, Piper ONNX TTS, Vision OCR, and real-time audio engines.</span>
+        </li>
+        <li>
+          <strong>Cloudflare Edge &amp; APIs</strong>
+          <span>Always-on Workers, D1 SQLite, R2 storage, and native APNs push infrastructure.</span>
+        </li>
+      </ul>
     </section>
   </main>
 
   <footer class="container">
-    <div>© 2026 Bee Studio Labs · Mobile &amp; Backend Engineering</div>
+    <div>© 2026 Bee Studio Labs · Independent iOS &amp; Edge Product Studio</div>
     <div>
-      <a href="/privacy/">Privacy Policy</a> ·
+      <a href="/privacy/">Privacy</a> ·
       <a href="/terms/">Terms</a> ·
       <a href="/services/">Services</a> ·
       <a href="/contact/">Contact</a> ·
@@ -273,16 +463,76 @@
   </footer>
 
   <script>
-    const buttons = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('#apps-grid .card');
-    buttons.forEach(btn => {
+    // Hero Flagship Stage Switcher
+    const stageData = {
+      paperaloud: {
+        img: "/assets/showcase/paperaloud.jpg",
+        alt: "PaperAloud offline audiobook studio preview",
+        icon: "/assets/icons/paperaloud.jpg",
+        title: "PaperAloud",
+        sub: "Offline Neural TTS · PDF, EPUB & Scanned OCR",
+        url: "https://apps.apple.com/app/id6852222286"
+      },
+      cellproof: {
+        img: "/assets/showcase/cellproof.jpg",
+        alt: "CellProof daily celestial logic puzzle preview",
+        icon: "/assets/icons/cellproof.jpg",
+        title: "CellProof",
+        sub: "Daily Pure-Deduction Logic Grid · Game Center & Widgets",
+        url: "https://apps.apple.com/app/id6852546347"
+      },
+      walkpin: {
+        img: "/assets/showcase/walkpin.jpg",
+        alt: "WalkPin live safety beacon preview",
+        icon: "/assets/icons/walkpin.jpg",
+        title: "WalkPin",
+        sub: "Personal Safety Timer · Duress PIN & Live Web Beacon",
+        url: "https://apps.apple.com/app/id6852352357"
+      }
+    };
+
+    const stageTabs = document.querySelectorAll('.stage-tab');
+    const stageImg = document.getElementById('stageImg');
+    const stageIcon = document.getElementById('stageIcon');
+    const stageTitle = document.getElementById('stageTitle');
+    const stageSub = document.getElementById('stageSub');
+    const stageLink = document.getElementById('stageLink');
+
+    stageTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const key = tab.dataset.stage;
+        const item = stageData[key];
+        if (!item) return;
+        stageTabs.forEach(t => {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+        });
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
+        stageImg.style.opacity = '0.35';
+        setTimeout(() => {
+          stageImg.src = item.img;
+          stageImg.alt = item.alt;
+          stageIcon.src = item.icon;
+          stageTitle.textContent = item.title;
+          stageSub.textContent = item.sub;
+          stageLink.href = item.url;
+          stageImg.style.opacity = '1';
+        }, 120);
+      });
+    });
+
+    // Directory Category Filter
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const dirItems = document.querySelectorAll('#apps-grid .dir-item');
+    filterButtons.forEach(btn => {
       btn.addEventListener('click', () => {
-        buttons.forEach(b => b.classList.remove('active'));
+        filterButtons.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
         const filter = btn.dataset.filter;
-        cards.forEach(card => {
-          const cats = card.dataset.category.split(' ');
-          card.style.display = (filter === 'all' || cats.includes(filter)) ? 'flex' : 'none';
+        dirItems.forEach(item => {
+          const cats = item.dataset.category.split(' ');
+          item.style.display = (filter === 'all' || cats.includes(filter)) ? 'flex' : 'none';
         });
       });
     });
