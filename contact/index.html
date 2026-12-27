@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Contact &amp; Project Inquiry — Bee Studio Labs</title>
-  <link rel="stylesheet" href="/assets/styles.css" />
+  <title>Start a Project — Bee Studio Labs</title>
+  <link rel="icon" type="image/jpeg" href="/assets/icons/beestudio.jpg" />
+  <link rel="stylesheet" href="/assets/styles.css?v=4" />
 </head>
 <body>
   <div class="nav-wrap">
@@ -14,18 +15,18 @@
         <span>Bee Studio Labs</span>
       </a>
       <div class="nav-links">
-        <a href="/#apps" class="hide-sm">Apps</a>
+        <a href="/#capabilities" class="hide-sm">Capabilities</a>
+        <a href="/#work" class="hide-sm">Work</a>
         <a href="/services/">Services</a>
-        <a href="/contact/" class="nav-cta">Hire Us</a>
+        <a href="/contact/" class="nav-cta">Start a Project</a>
       </div>
     </div>
   </div>
 
   <main class="container" style="padding-bottom: 72px;">
     <section class="hero" style="padding-bottom: 32px;">
-      <span class="pill">Work With Us</span>
-      <h1>Tell us what you want to build.</h1>
-      <p class="lead">Looking to launch a custom mobile product, build a scalable backend, or integrate AI/audio features? Send a quick brief below or email us directly.</p>
+      <h1>Tell us what you're <em>building</em>.</h1>
+      <p class="lead">Launching a web platform, shipping an iOS &amp; Android app, or scaling a backend and AI pipeline? Send a short brief below or email us directly — we respond within 24 hours.</p>
     </section>
 
     <div class="form-card">
@@ -35,29 +36,30 @@
           <input id="name" type="text" placeholder="Alex Morgan" required />
         </div>
         <div class="field">
-          <label for="email">Your Email</label>
+          <label for="email">Work Email</label>
           <input id="email" type="email" placeholder="alex@company.com" required />
         </div>
         <div class="field">
-          <label for="scope">Project Type</label>
+          <label for="scope">Engagement Type</label>
           <select id="scope">
-            <option value="New Mobile App (0 to Launch)">New Mobile App (0 to Launch)</option>
-            <option value="Full-Stack Mobile + Backend Product">Full-Stack Mobile + Backend Product</option>
-            <option value="Backend, APIs & Cloud Architecture">Backend, APIs &amp; Cloud Architecture</option>
-            <option value="AI, Audio & Computer Vision Feature">AI, Audio &amp; Computer Vision Feature</option>
-            <option value="UI Redesign & Monetization">UI Redesign &amp; Monetization</option>
-            <option value="App Support / General Inquiry">App Support / General Inquiry</option>
+            <option value="Full-Stack Web + Mobile Product (0 to Launch)">Full-Stack Web + Mobile Product (0 to Launch)</option>
+            <option value="Web Application / SaaS Platform">Web Application / SaaS Platform</option>
+            <option value="iOS & Android Mobile App">iOS &amp; Android Mobile App</option>
+            <option value="Backend, APIs & Cloud Infrastructure">Backend, APIs &amp; Cloud Infrastructure</option>
+            <option value="Applied AI, Audio & Document Pipelines">Applied AI, Audio &amp; Document Pipelines</option>
+            <option value="Design System & Frontend Rebuild">Design System &amp; Frontend Rebuild</option>
+            <option value="General Inquiry / Support">General Inquiry / Support</option>
           </select>
         </div>
         <div class="field">
           <label for="brief">Project Brief</label>
-          <textarea id="brief" placeholder="Share a short overview of your app idea, target timeline, and key features..." required></textarea>
+          <textarea id="brief" placeholder="Share a quick overview of your product, platforms (web / iOS / Android), target timeline, and goals..." required></textarea>
         </div>
-        <div class="hero-actions">
+        <div class="hero-actions" style="margin-bottom: 0;">
           <button type="submit" class="btn btn-primary">Send Inquiry via Email</button>
           <button type="button" id="copy-email" class="btn btn-secondary">Copy Email Address</button>
         </div>
-        <p id="copy-status" style="margin-top: 12px; font-size: 13px; color: #2E7D5B; font-weight: 600; display: none;">
+        <p id="copy-status" style="margin-top: 12px; font-size: 13px; color: var(--sage); font-weight: 600; display: none;">
           Copied: bee.applicationdesign@gmail.com
         </p>
       </form>
@@ -65,8 +67,13 @@
   </main>
 
   <footer class="container">
-    <div>© 2026 Bee Studio Labs</div>
-    <div><a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms</a> · <a href="mailto:bee.applicationdesign@gmail.com">bee.applicationdesign@gmail.com</a></div>
+    <div>© 2026 Bee Studio Labs · Software Engineering &amp; Product Studio</div>
+    <div>
+      <a href="/privacy/">Privacy</a> ·
+      <a href="/terms/">Terms</a> ·
+      <a href="/services/">Services</a> ·
+      <a href="mailto:bee.applicationdesign@gmail.com">bee.applicationdesign@gmail.com</a>
+    </div>
   </footer>
 
   <script>

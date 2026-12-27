@@ -640,31 +640,69 @@ h1 em {
   text-underline-offset: 3px;
 }
 
-/* Studio Principles */
+/* Studio Principles & Engineering Capabilities */
 .pillars {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
 }
 
 .pillar {
-  padding: 26px;
+  padding: 24px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
 }
 
 .pillar h3 {
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 700;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
   letter-spacing: -0.01em;
 }
 
 .pillar p {
-  font-size: 14.5px;
+  font-size: 14px;
   color: var(--muted);
-  line-height: 1.65;
+  line-height: 1.6;
+}
+
+.pillar-stack {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.case-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.case-meta strong {
+  display: block;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--accent);
+  text-transform: uppercase;
+  margin-bottom: 3px;
+}
+
+.case-meta span {
+  font-size: 13px;
+  color: var(--ink);
+  line-height: 1.45;
 }
 
 /* Partner / Hire Band */
@@ -826,7 +864,7 @@ footer a:hover { color: var(--accent); }
   }
   .flagship-row.reverse .flagship-media { order: 0; }
   .directory { grid-template-columns: 1fr; }
-  .pillars { grid-template-columns: 1fr; }
+  .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 640px) {
@@ -835,4 +873,6 @@ footer a:hover { color: var(--accent); }
   .nav-links .hide-sm { display: none; }
   .hire-band { padding: 30px 22px; }
   .flagship-row { padding: 16px; }
+  .pillars { grid-template-columns: 1fr; }
+  .case-meta { grid-template-columns: 1fr; }
 }

@@ -4,7 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Services &amp; Capabilities — Bee Studio Labs</title>
-  <link rel="stylesheet" href="/assets/styles.css" />
+  <link rel="icon" type="image/jpeg" href="/assets/icons/beestudio.jpg" />
+  <link rel="stylesheet" href="/assets/styles.css?v=4" />
 </head>
 <body>
   <div class="nav-wrap">
@@ -14,83 +15,89 @@
         <span>Bee Studio Labs</span>
       </a>
       <div class="nav-links">
-        <a href="/#apps" class="hide-sm">Apps</a>
+        <a href="/#capabilities" class="hide-sm">Capabilities</a>
+        <a href="/#work" class="hide-sm">Work</a>
         <a href="/services/" class="active">Services</a>
-        <a href="/contact/" class="nav-cta">Hire Us</a>
+        <a href="/contact/" class="nav-cta">Start a Project</a>
       </div>
     </div>
   </div>
 
   <main class="container">
     <section class="hero">
-      <span class="pill">Services &amp; Capabilities</span>
-      <h1>Built for founders who want end-to-end mobile &amp; backend quality.</h1>
-      <p class="lead">Every product we ship — internal or client — combines clean mobile UX, resilient backend infrastructure, and fast iteration from prototype to production.</p>
+      <h1>Built for teams that want full-stack engineering <em>velocity</em>.</h1>
+      <p class="lead">Whether you need a web platform, an iOS &amp; Android mobile app, a scalable backend API, or applied AI workflows, we ship clean, maintainable production systems from architecture to launch.</p>
       <div class="hero-actions">
-        <a href="/contact/" class="btn btn-primary">Request a Quote</a>
-        <a href="/#apps" class="btn btn-secondary">See Live Apps</a>
+        <a href="/contact/" class="btn btn-primary">Request a Proposal</a>
+        <a href="/#work" class="btn btn-secondary">See Shipped Work</a>
       </div>
     </section>
 
-    <div class="grid" style="margin-bottom: 56px;">
-      <div class="card">
+    <div class="pillars" style="margin-bottom: 64px;">
+      <div class="pillar">
         <div>
-          <span class="card-tag">01 · Full-Cycle Build</span>
-          <h3>0 → 1 Mobile Product Launch</h3>
-          <p>From product spec and visual design system to TestFlight/beta builds, localized metadata, and store launch.</p>
-          <div class="tech-tags">
-            <span>Mobile Apps</span><span>Design System</span><span>Localization</span><span>Store Launch</span>
-          </div>
+          <h3>Web Platforms &amp; SaaS</h3>
+          <p>High-performance web applications, customer portals, dashboards, and marketing sites with crisp design systems and strong Core Web Vitals.</p>
         </div>
+        <div class="pillar-stack">TypeScript · React · Next.js · Tailwind</div>
       </div>
 
-      <div class="card">
+      <div class="pillar">
         <div>
-          <span class="card-tag">02 · Cloud &amp; Intelligence</span>
-          <h3>Backend, APIs &amp; Applied AI</h3>
-          <p>Scalable APIs, edge workers, databases, plus on-device Whisper, Vision OCR, and real-time audio/sensor pipelines.</p>
-          <div class="tech-tags">
-            <span>REST / GraphQL</span><span>Cloudflare / Cloud</span><span>Whisper</span><span>Vision OCR</span>
-          </div>
+          <h3>iOS &amp; Android Mobile</h3>
+          <p>End-to-end mobile engineering, offline-first sync, push notifications, subscriptions, localization, and App Store + Google Play launch management.</p>
         </div>
+        <div class="pillar-stack">Swift · Kotlin · Cross-Platform · IAP</div>
       </div>
 
-      <div class="card">
+      <div class="pillar">
         <div>
-          <span class="card-tag">03 · Revenue &amp; Growth</span>
-          <h3>StoreKit 2, Paywalls &amp; ASO</h3>
-          <p>Compliant subscription architecture (Yearly, Monthly, Lifetime, Welcome Offers), onboarding funnels, and localized App Store assets.</p>
-          <div class="tech-tags">
-            <span>StoreKit 2</span><span>Onboarding</span><span>Localization</span><span>ASO</span>
-          </div>
+          <h3>Backend, APIs &amp; Cloud</h3>
+          <p>Production REST &amp; GraphQL services, edge workers, relational databases, authentication, file storage, and automated background pipelines.</p>
         </div>
+        <div class="pillar-stack">Cloudflare · Node · PostgreSQL · R2 / S3</div>
+      </div>
+
+      <div class="pillar">
+        <div>
+          <h3>Applied AI &amp; Automation</h3>
+          <p>LLM agents, document OCR, speech recognition, neural audio, and real-time sensor integrations built for reliability and low operating cost.</p>
+        </div>
+        <div class="pillar-stack">LLMs · Whisper · ONNX · Vision OCR</div>
       </div>
     </div>
 
     <section class="hire-band">
-      <h2>How we work together</h2>
-      <p class="sub">Simple, transparent milestones with weekly TestFlight builds you can test directly on your iPhone.</p>
-      <div class="hire-grid">
-        <div class="hire-item">
-          <h3>Week 1 · Scope &amp; UI</h3>
-          <p>Lock core value proposition, color &amp; navigation system, and interactive prototype.</p>
-        </div>
-        <div class="hire-item">
-          <h3>Weeks 2–3 · Core Build</h3>
-          <p>Native SwiftUI implementation, hardware/AI integration, StoreKit 2, and localization.</p>
-        </div>
-        <div class="hire-item">
-          <h3>Week 4 · TestFlight &amp; Launch</h3>
-          <p>QA pass, App Store Connect assets, privacy pages, and review submission support.</p>
-        </div>
+      <div>
+        <h2>How we work together.</h2>
+        <p class="sub">Direct collaboration with senior engineers — clear scope, weekly staging builds across web and mobile, and zero agency overhead.</p>
+        <a href="/contact/" class="btn btn-primary">Book a Discovery Call</a>
       </div>
-      <a href="/contact/" class="btn" style="background: #F5B951; color: #1A2238;">Book a Project Slot</a>
+      <ul class="hire-list">
+        <li>
+          <strong>Week 1 · Architecture &amp; Design System</strong>
+          <span>Lock product scope, API contracts, data model, and interactive UI system.</span>
+        </li>
+        <li>
+          <strong>Weeks 2–4 · Full-Stack Build</strong>
+          <span>Iterative weekly staging releases across web, mobile, and backend infrastructure.</span>
+        </li>
+        <li>
+          <strong>Launch &amp; Handoff</strong>
+          <span>Production deployment, store submissions, monitoring, and clean codebase handoff.</span>
+        </li>
+      </ul>
     </section>
   </main>
 
   <footer class="container">
-    <div>© 2026 Bee Studio Labs</div>
-    <div><a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms</a> · <a href="mailto:bee.applicationdesign@gmail.com">bee.applicationdesign@gmail.com</a></div>
+    <div>© 2026 Bee Studio Labs · Software Engineering &amp; Product Studio</div>
+    <div>
+      <a href="/privacy/">Privacy</a> ·
+      <a href="/terms/">Terms</a> ·
+      <a href="/contact/">Contact</a> ·
+      <a href="mailto:bee.applicationdesign@gmail.com">bee.applicationdesign@gmail.com</a>
+    </div>
   </footer>
 </body>
 </html>
