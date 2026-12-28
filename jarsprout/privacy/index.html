@@ -3,19 +3,17 @@
 <head>
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JarSprout — Privacy Policy</title>
-  <link rel="icon" type="image/jpeg" href="/assets/icons/beestudio.jpg" />
-  <link rel="stylesheet" href="/assets/styles.css?v=4" />
+  <link rel="stylesheet" href="/assets/styles.css" />
 </head>
 <body>
   <main class="container" style="padding: 48px 20px; max-width: 740px;">
     <p style="margin-bottom: 16px;"><a href="/">← Bee Studio Labs</a></p>
-    <h1 style="font-size: 36px; margin-bottom: 10px;">JarSprout Privacy Policy</h1>
-    <p style="color: var(--muted); margin-bottom: 24px;">Last updated: December 28, 2026</p>
-    <div class="card" style="gap: 16px;">
-      <p><strong>Single-Device Default &amp; Optional Multi-Device Sync:</strong> JarSprout works 100% locally on a single shared iPhone or iPad with zero account or cloud upload required. When a parent voluntarily taps <em>Pair Family Device</em> to connect a child's device or a co-parent's iPhone, family chores, progress, and balances sync via our backend at <code>api.beestudiolabs.com</code> (Cloudflare Workers + D1 SQLite) using single-use 6-digit pairing codes (15-minute expiry, rate-limited) and SHA-256 hashed device tokens. Zero child email or password is ever collected.</p>
-      <p><strong>Parental Gate &amp; Child Privacy:</strong> Switching from Kid Mode to Parent Mode is protected by a Parental Gate (4-digit Parent PIN, Face ID, or an adult math challenge). In-App Purchases, settings, and external links are strictly restricted to Parent Mode and never shown in Kid Mode.</p>
-      <p><strong>Private, EXIF-Stripped Photo Proofs (30-Day Auto-Delete):</strong> Optional chore photo proofs are resized on-device (max 1080px JPEG), stripped of all EXIF, GPS location, and camera metadata, and stored locally. When multi-device sync is enabled, proofs are uploaded to a private, token-authenticated Cloudflare R2 bucket accessible only to paired devices in the same family. Parents can delete any photo immediately (removing both local and cloud copies), and cloud photos are automatically purged after 30 days by our scheduled cleanup job.</p>
-      <p><strong>Zero Ads, Zero Tracking:</strong> JarSprout contains no third-party advertising SDKs, analytics trackers, or data brokers. Optional Family Pro subscriptions and one-time lifetime purchases are processed solely by Apple StoreKit 2.</p>
+    <h1 style="font-size: 32px; margin-bottom: 10px;">JarSprout Privacy Policy</h1>
+    <p style="color: var(--muted); margin-bottom: 24px;">Last updated: December 27, 2026</p>
+    <div class="card" style="gap: 14px;">
+      <p><strong>Parent-Controlled Family Accounts:</strong> Only parents create an account (via Sign in with Apple, Google, or Email). Kid devices pair via a temporary 6-digit family code with zero child email or password required.</p>
+      <p><strong>Private Photo Proofs &amp; 30-Day Auto-Purge:</strong> Optional chore photo proofs are compressed on-device, stored in a private family-only bucket, and automatically deleted after 30 days while keeping chore completion history.</p>
+      <p><strong>Zero Ads &amp; Zero Tracking:</strong> JarSprout contains zero third-party advertising or analytics SDKs. Family Pro subscriptions are processed securely by Apple StoreKit.</p>
       <p><strong>Contact:</strong> <a href="mailto:bee.applicationdesign@gmail.com">bee.applicationdesign@gmail.com</a></p>
     </div>
   </main>

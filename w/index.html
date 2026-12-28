@@ -13,13 +13,12 @@
     .ACTIVE { background:#E7F4EE; color:var(--sage); }
     .SAFE { background:#E7F4EE; color:var(--sage); }
     .SOS, .DURESS_SOS { background:#FDECEC; color:var(--terra); }
-    .STALE { background:#FEF5E7; color:var(--amber); }
     h1 { font-size:24px; margin-bottom:4px; }
     .sub { color:var(--muted); font-size:14px; margin-bottom:18px; }
     .grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:16px; }
     .pill { background:var(--bg); border-radius:14px; padding:12px; }
     .label { font-size:11px; font-weight:700; color:var(--muted); text-transform:uppercase; margin-bottom:4px; }
-    .val { font-size:15px; font-weight:700; }
+    .val { font-size:16px; font-weight:700; }
     .note { background:var(--bg); border-radius:14px; padding:12px; font-size:14px; margin-bottom:16px; }
     .btn { display:block; width:100%; text-align:center; background:var(--ink); color:#fff; text-decoration:none; font-weight:700; padding:14px; border-radius:14px; margin-top:10px; }
     .btn.sos { background:var(--terra); }
@@ -33,26 +32,16 @@
     <p id="mode" class="sub">Connecting to live session…</p>
     <div class="grid">
       <div class="pill"><div class="label">Battery</div><div id="battery" class="val">—</div></div>
-      <div class="pill"><div class="label">Location Freshness</div><div id="updated" class="val">—</div></div>
+      <div class="pill"><div class="label">Last Update</div><div id="updated" class="val">—</div></div>
     </div>
     <div id="noteBox" class="note" style="display:none;"></div>
     <a id="mapBtn" class="btn" href="#" target="_blank" style="display:none;">Open Location in Apple Maps</a>
     <a id="gmapBtn" class="btn" href="#" target="_blank" style="display:none;background:#2F6FED;">Open Location in Google Maps</a>
-    <p id="foot" class="foot">Powered by WalkPin · beestudiolabs.com</p>
+    <p class="foot">Powered by WalkPin · Bee Studio Labs · Auto-refreshes every 5s</p>
   </main>
   <script>
     const hash = location.hash.replace(/^#/, "").trim();
-    const isLiveId = /^[a-f0-9]{12,64}$/.test(hash);
-    let pollTimer = null;
-
-    function formatFreshness(ts, hasCoords) {
-      if (!hasCoords) return "LOCATION UNAVAILABLE";
-      if (!ts) return "—";
-      const ageSec = Math.max(0, Math.round((Date.now() - Date.parse(ts)) / 1000));
-      if (ageSec <= 60) return `LIVE · ${ageSec}s ago`;
-      const mins = Math.max(1, Math.round(ageSec / 60));
-      return `STALE · ${mins}m ago`;
-    }
+    const isLiveId = /^[a-f0-9]{12,24}$/.test(hash);
 
     function render(d) {
       const st = d.status || "ACTIVE";
@@ -62,14 +51,11 @@
       document.getElementById("sender").textContent = d.sender_name || d.sender || "WalkPin User";
       document.getElementById("mode").textContent = (d.mode || "Safety Session") + (st === "DURESS_SOS" ? " · Silent Duress Triggered" : "");
       document.getElementById("battery").textContent = (d.battery ?? "—") + "%";
-
-      const hasCoords = typeof d.lat === "number" && typeof d.lng === "number";
       const ts = d.updated_at || d.updatedIso;
-      document.getElementById("updated").textContent = formatFreshness(ts, hasCoords);
-
+      document.getElementById("updated").textContent = ts ? new Date(ts).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" }) : "—";
       const note = d.note || "";
       if (note) { const nb = document.getElementById("noteBox"); nb.style.display = "block"; nb.textContent = note; }
-      if (hasCoords) {
+      if (typeof d.lat === "number" && typeof d.lng === "number") {
         const mb = document.getElementById("mapBtn");
         mb.style.display = "block";
         mb.href = `https://maps.apple.com/?ll=${d.lat},${d.lng}&q=${encodeURIComponent((d.sender_name || "WalkPin") + " (" + st + ")")}`;
@@ -78,39 +64,27 @@
         gb.style.display = "block";
         gb.href = `https://maps.google.com/?q=${d.lat},${d.lng}`;
       }
-      return st;
     }
 
     async function pollLive() {
       try {
         const r = await fetch(`https://api.beestudiolabs.com/walkpin/sessions/${hash}`);
         if (!r.ok) throw new Error("not found");
-        const data = await r.json();
-        const st = render(data);
-
-        // Adaptive polling: 15s ACTIVE, 4s SOS, STOP on SAFE
-        if (st === "SAFE") {
-          document.getElementById("foot").textContent = "Session completed safely · Live updates stopped · beestudiolabs.com";
-          return;
-        }
-        const nextDelayMs = (st === "SOS" || st === "DURESS_SOS") ? 4000 : 15000;
-        document.getElementById("foot").textContent = `Powered by WalkPin · beestudiolabs.com · Auto-refreshes every ${nextDelayMs / 1000}s`;
-        pollTimer = setTimeout(pollLive, nextDelayMs);
+        render(await r.json());
       } catch (e) {
-        document.getElementById("statusBadge").className = "badge STALE";
         document.getElementById("statusBadge").textContent = "SESSION UNAVAILABLE";
-        document.getElementById("mode").textContent = "This beacon link has expired or been deleted.";
-        document.getElementById("foot").textContent = "Live updates stopped · beestudiolabs.com";
+        document.getElementById("mode").textContent = "This beacon link has expired or does not exist.";
       }
     }
 
     if (isLiveId) {
       pollLive();
+      setInterval(pollLive, 5000);
     } else if (hash) {
       try {
         const b64 = hash.replace(/-/g, "+").replace(/_/g, "/");
         render(JSON.parse(atob(b64)));
-        document.getElementById("foot").textContent = "Static Location Snapshot · WalkPin · beestudiolabs.com";
+        document.querySelector(".foot").textContent = "Static Location Snapshot · WalkPin";
       } catch (e) {
         document.getElementById("mode").textContent = "Invalid beacon link.";
       }

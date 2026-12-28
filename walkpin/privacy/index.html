@@ -10,14 +10,10 @@
   <main class="container" style="padding: 48px 20px; max-width: 740px;">
     <p style="margin-bottom: 16px;"><a href="/">← Bee Studio Labs</a></p>
     <h1 style="font-size: 32px; margin-bottom: 10px;">WalkPin Privacy Policy</h1>
-    <p style="color: var(--muted); margin-bottom: 24px;">Last updated: December 27, 2026</p>
+    <p style="color: var(--muted); margin-bottom: 24px;">Last updated: December 26, 2026</p>
     <div class="card" style="gap: 14px;">
-      <p><strong>Cloud Infrastructure (Cloudflare Workers &amp; D1):</strong> When you arm a Live Safety Session or trigger an SOS alert, WalkPin transmits your session status, display name, optional destination note, battery percentage, and periodic GPS coordinates to our backend at <code>api.beestudiolabs.com</code>, hosted on Cloudflare Workers and Cloudflare D1 (SQLite).</p>
-      <p><strong>Live Web Beacon Access &amp; Security:</strong> Each live session creates a cryptographically random read-only beacon URL (<code>beestudiolabs.com/w/#&lt;id&gt;</code>) that you can share with trusted contacts. Anyone with that link can view the live status and map coordinates until the session is completed or deleted. Updating location, triggering SOS, or marking a session safe requires a separate secret owner token stored only on your device and never included in the public URL.</p>
-      <p><strong>Data Retention &amp; Deletion:</strong> GPS ping history is automatically purged after <strong>14 days</strong>. Completed safe sessions are automatically purged after <strong>30 days</strong>. You may also request immediate session deletion at any time or contact us below.</p>
-      <p><strong>Push Notifications (APNs):</strong> If you grant notification permission, WalkPin registers your Apple Push Notification service (APNs) device token with our backend to deliver safety alerts and SOS cancellation updates.</p>
-      <p><strong>Data Kept Strictly On-Device:</strong> Your Trusted Contacts list, Safety PIN, Duress PIN, Face ID verification (Apple LocalAuthentication), and Discreet Evidence Audio recordings remain stored strictly on your iPhone and are never uploaded to our servers.</p>
-      <p><strong>No Ads or Data Selling:</strong> WalkPin does not include third-party advertising SDKs, data brokers, or cross-app tracking.</p>
+      <p><strong>Location &amp; Safety Beacons:</strong> WalkPin accesses your location only when you arm a walk timer or trigger an SOS check-in. Your Live Web Beacon link is generated locally and shared only with the trusted contacts you choose.</p>
+      <p><strong>Contacts, Face ID &amp; Audio:</strong> Trusted contacts, Safety/Duress PINs, and discreet evidence audio clips remain stored locally on your device. Face ID is evaluated solely through Apple's LocalAuthentication framework.</p>
       <p><strong>Contact:</strong> <a href="mailto:bee.applicationdesign@gmail.com">bee.applicationdesign@gmail.com</a></p>
     </div>
   </main>
