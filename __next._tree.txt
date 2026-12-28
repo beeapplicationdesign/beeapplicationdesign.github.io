@@ -1,0 +1,12 @@
+:HL["/_next/static/chunks/0y2hnc4ckm51w.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/screens/walkpin-dial.png","image"]
+:HL["/screens/walkpin-armed.png","image"]
+:HL["/screens/walkpin-tools.png","image"]
+:HL["/assets/icons/paperaloud.jpg","image"]
+:HL["/screens/paperaloud-library.png","image"]
+:HL["/screens/paperaloud-reader.png","image"]
+:HL["/screens/paperaloud-playing.png","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"fNiEbdAj70HfG9QBk4qi6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
